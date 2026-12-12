@@ -88,5 +88,6 @@ mysusgeneral.com
 *.oss-cn-hongkong.aliyuncs.com
 c05.45-39-198-18.sslip.io
 179.43.175.22.nip.io
-
+neme.excellentboy.xyz
+exoticamart.oss-ap-southeast-1.aliyuncs.com
 
